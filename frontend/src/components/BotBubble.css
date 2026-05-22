@@ -1,0 +1,51 @@
+/* ── Bot Bubble — pixel-arcade dialog box ────────────────────── */
+.bot-message {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-2);
+  justify-content: flex-start;
+}
+
+.bot-message__avatar,
+.bot-message__avatar-spacer {
+  flex: 0 0 var(--avatar-size);
+  height: var(--avatar-size);
+  width: var(--avatar-size);
+}
+
+.bot-message__avatar {
+  background: var(--surface-shadow);
+  border: var(--border-width) solid var(--accent-magenta);
+  box-shadow: var(--arcade-shadow-small);
+  display: block;
+  image-rendering: pixelated;
+}
+
+.bot-message__avatar-spacer {
+  display: block;
+}
+
+.bot-message__bubble {
+  background: linear-gradient(180deg, #311463 0%, var(--bubble-bot-bg) 100%);
+  border: var(--border-width) solid var(--bubble-bot-border);
+  box-shadow: var(--arcade-shadow), inset 0 0 0 2px rgba(255, 57, 216, 0.35);
+  color: var(--bubble-bot-text);
+  font: 400 16px / 24px var(--font-ui);
+  max-width: min(85%, 440px);
+  padding: var(--space-3) var(--space-4);
+}
+
+.bot-message__bubble p {
+  font-kerning: normal;
+  margin: 0;
+  overflow-wrap: anywhere;
+  text-rendering: optimizeLegibility;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 360px) {
+  .bot-message__bubble {
+    font-size: 15px;
+    line-height: 22px;
+  }
+}

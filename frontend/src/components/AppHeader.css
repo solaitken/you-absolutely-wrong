@@ -1,0 +1,98 @@
+/* ── App Header — pixel game title bar ───────────────────────── */
+.app-header {
+  align-items: center;
+  background: linear-gradient(90deg, #21124e 0%, var(--surface-raised) 42%, #2e0f3f 100%);
+  border-bottom: var(--border-width) solid var(--accent-cyan);
+  box-shadow: 0 4px 0 var(--accent-magenta), 0 8px 0 var(--surface-shadow);
+  display: flex;
+  justify-content: space-between;
+  min-height: 56px;
+  padding: var(--space-2) var(--page-gutter);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.app-header__brand {
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.app-header__logo {
+  display: block;
+  flex: 0 0 auto;
+  height: 28px;
+  image-rendering: pixelated;
+  width: 28px;
+}
+
+.app-header__copy {
+  min-width: 0;
+}
+
+.app-header__title {
+  color: var(--accent);
+  font: 400 10px / 16px var(--font-pixel);
+  letter-spacing: 1px;
+  margin: 0;
+  text-shadow: 2px 2px 0 var(--accent-red-deep), 4px 4px 0 var(--surface-shadow);
+  text-transform: uppercase;
+}
+
+.app-header__subline {
+  color: var(--accent-cyan);
+  font: 400 10px / 16px var(--font-pixel);
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.app-header__clear {
+  align-items: center;
+  background: var(--accent-red);
+  border: var(--border-width) solid var(--accent-red-deep);
+  box-shadow: var(--arcade-shadow-small);
+  color: var(--text-primary);
+  cursor: pointer;
+  display: inline-flex;
+  font: 400 16px / 1 var(--font-ui);
+  height: 44px;
+  justify-content: center;
+  margin-right: -6px;
+  padding: 0;
+  transform: scale(1);
+  width: 44px;
+}
+
+.app-header__clear:hover {
+  background: var(--accent-magenta);
+  border-color: var(--accent-cyan);
+  color: var(--text-on-accent);
+}
+
+.app-header__clear:active {
+  color: var(--text-primary);
+  transform: scale(0.98);
+}
+
+@media (min-width: 641px) {
+  .app-header {
+    min-height: 64px;
+  }
+
+  .app-header__logo {
+    height: 36px;
+    width: 36px;
+  }
+
+  .app-header__title {
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  .app-header__subline {
+    font-size: 11px;
+    line-height: 18px;
+  }
+}

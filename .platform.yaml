@@ -1,0 +1,17 @@
+name: you-absolutely-wrong
+created: 2026-05-22
+description: "A parody chat app where AI always confidently disagrees with you"
+subdomain: you-absolutely-wrong
+github_repo: solaitken/you-absolutely-wrong
+components:
+  frontend:
+    runtime: static
+    path: ./frontend
+    static_root: ./frontend/dist
+    route: "/*"
+  backend:
+    runtime: hono
+    path: ./backend
+    port: 30001
+    start: "node dist/index.js"
+    route: "/api/*"

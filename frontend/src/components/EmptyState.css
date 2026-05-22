@@ -1,0 +1,32 @@
+/* ── Empty State — pixel taunt text ──────────────────────────── */
+.empty-state {
+  align-items: center;
+  animation: empty-state-in 240ms ease-out;
+  color: var(--accent-cyan);
+  display: flex;
+  flex: 1;
+  font: 400 11px / 18px var(--font-pixel);
+  justify-content: center;
+  min-height: 45dvh;
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+}
+
+.empty-state p {
+  background: linear-gradient(180deg, #241157 0%, var(--surface-raised) 100%);
+  border: var(--border-width) solid var(--accent);
+  box-shadow: var(--arcade-shadow);
+  margin: 0;
+  max-width: 340px;
+  padding: var(--space-4);
+}
+
+@keyframes empty-state-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
